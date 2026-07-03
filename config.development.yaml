@@ -1,0 +1,3 @@
+port: 8047
+workers: 11
+debug: true
